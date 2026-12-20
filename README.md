@@ -31,6 +31,7 @@ Materi yang dipelajari dan diimplementasikan dalam repository ini meliputi:
 - Klasifikasi Gambar
 - Teknik Regresi Gambar
 - Teknik Analisis Pose dan Geometri Tubuh
+- Teknik Segmentasi Gambar 1 (Segmentasi Semantik Berbasis Deep Learning)
 
 > Catatan: Materi pada setiap file menyesuaikan dengan silabus dan modul praktikum yang diberikan dosen.
 
